@@ -1,7 +1,9 @@
 package com.pluralsight;
 
 public class ShoppingList {
+    // main: a starting point (method)
     public static void main(String[] args) {
+        //printing list, Print Line = each on a new line
         System.out.println("apricot");
         System.out.println("apple");
         System.out.println("pineapple");
